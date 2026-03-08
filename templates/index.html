@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema M.O. Tarjas</title>
+</head>
+<body>
+
+<h1>Sistema M.O. Tarjas</h1>
+
+<p>Base de datos conectada.</p>
+
+<h2>Tablas de la base:</h2>
+
+<ul>
+{% for t in tablas %}
+<li>{{ t[0] }}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
